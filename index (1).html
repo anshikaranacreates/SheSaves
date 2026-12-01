@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff6f9">
+<meta name="description" content="SheSaves helps young women build financial confidence with budgeting, savings goals, monthly check-ins and money lessons.">
+<meta property="og:title" content="SheSaves | Money confidence starts here">
+<meta property="og:description" content="Budget, save, learn and understand your money. Free and private by default.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,700&display=swap" rel="stylesheet">
+<title>SheSaves | Money confidence starts here</title>
+<style>
+:root{--bg:#fff8fa;--paper:#fff;--ink:#2a1f3d;--muted:#6e627b;--accent:#70458a;--line:#eaddec;--pink:#f8dce7;--mint:#dff2e8;--peach:#ffead8;--lav:#eae2f7;--red:#a83d54;--green:#24734d;--shadow:0 12px 35px #40204b0c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;padding-bottom:100px}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:var(--accent)}.shell{max-width:1000px;margin:auto;padding:22px 20px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0 22px}.brand{font:italic 700 2rem "Playfair Display",serif;color:var(--accent)}.top small{display:block;color:var(--muted);font-size:.8rem}.hero{padding:38px 0 32px}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;color:var(--accent);font-weight:700}.hero h1{font:italic 700 clamp(3rem,10vw,5.8rem)/1.02 "Playfair Display",serif;color:var(--accent);margin:8px 0 12px;letter-spacing:-.04em}.hero p{max-width:620px;color:var(--muted);font-size:1.1rem}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:999px;background:var(--ink);color:white;padding:11px 19px;font-weight:700;min-height:44px}.btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.soft{background:var(--lav);color:var(--ink)}.btn.danger{background:#f8e1e6;color:#842d43}.btn.small{padding:7px 12px;min-height:36px;font-size:.88rem}.tabs{display:flex;gap:7px;overflow:auto;padding:8px;background:#f0e8f2;border-radius:999px;position:sticky;top:8px;z-index:5;margin-bottom:25px}.tabs button{border:0;background:transparent;padding:10px 15px;border-radius:999px;white-space:nowrap;color:var(--ink);font-weight:700}.tabs button.active{background:var(--ink);color:white}.view{display:none}.view.active{display:block;animation:fade .2s}@keyframes fade{from{opacity:.5;transform:translateY(5px)}to{opacity:1;transform:none}}h2{font:italic 500 2rem/1.2 "Playfair Display",serif;margin:0 0 8px}h3{margin:0 0 8px;font-size:1.08rem}.sub{color:var(--muted);margin:0 0 20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow);min-width:0}.tint-pink{background:var(--pink)}.tint-mint{background:var(--mint)}.tint-peach{background:var(--peach)}.tint-lav{background:var(--lav)}.metric{font:italic 500 1.8rem "Playfair Display",serif;display:block;overflow-wrap:anywhere}.muted{color:var(--muted)}.smalltxt{font-size:.88rem;color:var(--muted)}label{display:block;font-size:.9rem;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);padding:11px 12px;min-height:44px}textarea{min-height:90px;resize:vertical}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field-full{grid-column:1/-1}.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.list{list-style:none;padding:0;margin:0}.list li{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:12px 0}.list li:last-child{border:0}.pill{font-size:.75rem;font-weight:700;border-radius:999px;padding:4px 9px;background:#f1eaf4}.positive{color:var(--green)}.negative{color:var(--red)}.progress{height:12px;border-radius:99px;background:#f0eaf2;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:var(--accent);border-radius:99px;width:0}.notice{padding:12px 14px;border-radius:14px;background:#f4eff7;color:var(--muted);font-size:.9rem;margin:12px 0}.notice.warn{background:#fff0e8;color:#814a28}.notice.good{background:#e8f5ed;color:#245c3f}.barrow{display:grid;grid-template-columns:95px 1fr auto;gap:10px;align-items:center;margin:9px 0;font-size:.88rem}.bartrack{height:10px;border-radius:99px;background:#f0eaf2;overflow:hidden}.bartrack i{display:block;height:100%;background:var(--accent);border-radius:99px}.lesson details{border:1px solid var(--line);border-radius:16px;padding:13px 16px;margin:10px 0;background:white}.lesson summary{font-weight:700;cursor:pointer}.lesson p,.lesson li{color:var(--muted)}.quiz-option{display:block;text-align:left;width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;background:white;margin:8px 0}.quiz-option.selected{border-color:var(--accent);background:var(--lav)}.feedback{font-weight:700;margin-top:12px}.goal{margin:12px 0;padding:15px;border:1px solid var(--line);border-radius:16px}.goal-actions{display:flex;gap:7px}.footer{margin-top:45px;padding-top:20px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}.hide{display:none!important}.toast{position:fixed;bottom:95px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:10px 16px;border-radius:99px;z-index:20;display:none;max-width:90%;text-align:center}.empty{padding:15px 0;color:var(--muted)}.report-head{border-radius:18px;padding:18px;background:var(--lav);margin-bottom:16px}.report-head h3{font:italic 500 1.5rem "Playfair Display",serif}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}.badge{display:inline-flex;padding:8px 12px;border-radius:12px;background:var(--mint);font-size:.85rem;font-weight:700;margin:4px}.lesson h4{margin:16px 0 4px;font-size:.95rem}.lesson ul{margin:4px 0;padding-left:20px}.lesson li{padding:2px 0}.lesson .intro{margin:6px 0 0}.try{margin-top:12px}.chk{margin-top:15px}.chk h3{margin-bottom:10px}.chk .notice{margin:8px 0}.chk p{margin:6px 0}.planbox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}.planbox div{background:#f4eff7;border-radius:14px;padding:12px}@media(max-width:650px){.planbox{grid-template-columns:1fr}}@media(max-width:650px){.shell{padding:14px}.grid,.grid.three,.two-col{grid-template-columns:1fr}.hero{padding-top:25px}.tabs{border-radius:18px}.fields{grid-template-columns:1fr}.field-full{grid-column:auto}.barrow{grid-template-columns:75px 1fr auto}.top{align-items:flex-start}}
+.ticker{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;font-size:.88rem;padding:10px 0}.ticker-track{display:inline-flex;animation:scroll 55s linear infinite;will-change:transform}.ticker:hover .ticker-track{animation-play-state:paused}.ticker span{padding:0 30px}.ticker span::before{content:"₹";color:var(--pink);margin-right:10px;font-weight:700}@keyframes scroll{to{transform:translateX(-50%)}}
+.hero2{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:26px 0 18px}.hero2 p{max-width:560px;color:var(--muted);font-size:1.1rem}
+.heroart{position:relative;min-height:270px;display:flex;align-items:center;justify-content:center}.blob{position:absolute;border-radius:50%;filter:blur(2px)}.blob.b1{width:230px;height:230px;background:var(--pink);top:0;right:6%}.blob.b2{width:150px;height:150px;background:var(--mint);bottom:0;left:4%}.coin{position:absolute;width:54px;height:54px;border-radius:50%;background:#fff;border:2px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font:italic 700 1.5rem "Playfair Display",serif;animation:floaty 6s ease-in-out infinite;box-shadow:var(--shadow)}.coin.c1{top:6%;left:10%}.coin.c2{bottom:10%;right:6%;animation-delay:-2s}.coin.c3{top:2%;right:2%;width:40px;height:40px;font-size:1.1rem;animation-delay:-4s}@keyframes floaty{50%{transform:translateY(-12px) rotate(6deg)}}
+.tipcard{position:relative;z-index:2;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px 22px;box-shadow:var(--shadow);max-width:340px;transform:rotate(-2deg)}.tipcard b{font:italic 500 1.3rem "Playfair Display",serif;color:var(--accent)}.tipcard p{margin:8px 0 14px;font-size:1rem;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 6px}.stats div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;text-align:center}.stats b{display:block;font:italic 500 2rem/1.1 "Playfair Display",serif;color:var(--accent)}.stats span{font-size:.88rem;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chip{border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:10px 16px;font-weight:700;min-height:44px;transition:background .15s,transform .15s}.chip:hover{background:var(--lav);transform:translateY(-2px)}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}.step i{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font:italic 700 1rem "Playfair Display",serif;margin-bottom:10px}.step b{display:block;margin-bottom:4px}.step p{margin:0;font-size:.9rem;color:var(--muted)}
+.cta{margin-top:34px;border-radius:26px;padding:30px 24px;background:var(--lav);text-align:center}.cta h2{margin-bottom:6px}.cta p{color:var(--muted);margin:0 auto;max-width:520px}.cta .actions{justify-content:center}
+@media(max-width:800px){.hero2{grid-template-columns:1fr}.heroart{min-height:240px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr 1fr}}@media(max-width:480px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.ticker{overflow:auto}}
+</style>
+</head>
+<body>
+<div class="ticker" role="region" aria-label="Money safety tips"><div class="ticker-track" id="tickerTrack"><span>Your UPI PIN is only for paying money, never for receiving it</span><span>Bank deposits are insured up to ₹5 lakh per depositor, per bank (DICGC)</span><span>Guaranteed high returns? That is a scam signal</span><span>Pay yourself first: save before you spend</span><span>Cyber fraud? Call 1930 or visit cybercrime.gov.in</span><span>Compare the total repayment on a loan, not just the EMI</span><span>Bank complaint stuck for 30 days? Take it to the RBI Ombudsman</span><span>Start early: compound interest rewards time</span></div></div>
+<div class="shell">
+<header class="top"><div><div class="brand">SheSaves</div><small>Money confidence starts here.</small></div><button class="btn secondary small" id="installBtn" hidden>Install app</button></header>
+<nav class="tabs" aria-label="Main sections">
+<button class="active" data-tab="overview">Home</button><button data-tab="budget">Budget</button><button data-tab="goals">Savings goals</button><button data-tab="checkin">Monthly check-in</button><button data-tab="learn">Learn</button><button data-tab="tools">Calculators</button>
+</nav>
+<main>
+<section class="view active" id="overview">
+<div class="hero2">
+  <div>
+    <div class="eyebrow">Money basics for girls</div>
+    <h1 style="font-size:clamp(2.8rem,9vw,4.5rem);font:italic 700 clamp(2.8rem,9vw,4.5rem)/1.02 'Playfair Display',serif;color:var(--accent);margin:8px 0 12px;letter-spacing:-.04em">SheSaves</h1>
+    <p>Plan your month, save for something you want and learn how banking, UPI and investing work. Free, and no sign-up.</p>
+    <div class="actions">
+      <button class="btn" data-tab="budget">Start budgeting</button>
+      <button class="btn secondary" data-tab="learn">Start learning</button>
+    </div>
+  </div>
+  <div class="heroart" aria-hidden="false">
+    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
+    <div class="coin c1" aria-hidden="true">₹</div><div class="coin c2" aria-hidden="true">₹</div><div class="coin c3" aria-hidden="true">₹</div>
+    <div class="tipcard"><b>Money tip</b><p id="tipText"></p><button class="btn soft small" id="tipNext">Another tip</button></div>
+  </div>
+</div>
+<div class="stats"><div><b>8</b><span>short lessons</span></div><div><b>12</b><span>quiz questions</span></div><div><b>6</b><span>calculators</span></div><div><b>0</b><span>sign-ups needed</span></div></div>
+<div style="margin-top:22px">
+  <h2>What you can do here</h2>
+  <p class="sub">Simple tools to help you feel more confident with money.</p>
+  <div class="grid">
+    <div class="card tint-mint"><h3>Budget</h3><p class="muted">Add money coming in, record spending and understand where it goes.</p><button class="btn secondary small" data-tab="budget">Open budget</button></div>
+    <div class="card tint-peach"><h3>Save</h3><p class="muted">Create more than one savings goal and track your progress.</p><button class="btn secondary small" data-tab="goals">View goals</button></div>
+    <div class="card tint-lav"><h3>Learn</h3><p class="muted">Explore banking, UPI safety, credit, saving, investing and more.</p><button class="btn secondary small" data-tab="learn">Explore lessons</button></div>
+    <div class="card tint-pink"><h3>Monthly check-in</h3><p class="muted">Review your month: income vs spending, refunds, overspending and what to do next.</p><button class="btn secondary small" data-tab="checkin">Start check-in</button></div>
+  </div>
+</div>
+<div style="margin-top:34px">
+  <h2>Pick a topic to learn</h2>
+  <p class="sub">Tap one to jump straight to its lesson.</p>
+  <div class="chips"><button class="chip" data-topic="0">Banking</button><button class="chip" data-topic="1">UPI safety</button><button class="chip" data-topic="2">Saving</button><button class="chip" data-topic="3">Loans and credit</button><button class="chip" data-topic="4">Investing</button><button class="chip" data-topic="5">Taxes</button><button class="chip" data-topic="6">Government schemes</button><button class="chip" data-topic="7">Your rights</button></div>
+</div>
+<div style="margin-top:34px">
+  <h2>How it works</h2>
+  <div class="steps" style="margin-top:12px">
+    <div class="step"><i>1</i><b>Add your money</b><p>Pocket money, a stipend, income or a gift.</p></div>
+    <div class="step"><i>2</i><b>Record spending</b><p>Add expenses. Use negative amounts for refunds or reversals.</p></div>
+    <div class="step"><i>3</i><b>Set a goal</b><p>Choose a target and track how close you are.</p></div>
+    <div class="step"><i>4</i><b>Check in monthly</b><p>See where your money went and what to do next.</p></div>
+    <div class="step"><i>5</i><b>Learn as you go</b><p>Short lessons, a quiz and calculators.</p></div>
+  </div>
+</div>
+<div class="card tint-lav" style="margin-top:22px">
+  <h2>Why SheSaves</h2>
+  <p style="margin:0">Many girls are never taught how money works. SheSaves starts with the basics, in plain words, so a first budget or a first savings goal feels easier.</p>
+</div>
+<div style="margin-top:30px">
+  <h2>Questions</h2>
+  <div class="lesson">
+    <details><summary>Is it free?</summary><p>Yes. There is nothing to pay for.</p></details>
+    <details><summary>Do I need an account?</summary><p>No. Your entries are saved in this browser on this device.</p></details>
+    <details><summary>Where is my data stored?</summary><p>Your budget, transactions and goals are stored locally in your browser. Clearing browser data may remove them, so download your monthly check-in to keep a copy.</p></details>
+    <details><summary>Is this financial advice?</summary><p>No. SheSaves is an educational tool, not personal financial, tax or investment advice.</p></details>
+  </div>
+</div>
+<div class="cta"><h2>Ready when you are</h2><p>Start with this month's money or learn one new thing. Both take a few minutes.</p><div class="actions"><button class="btn" data-tab="budget">Open budget</button><button class="btn secondary" data-tab="learn">Explore lessons</button></div></div>
+</section>
+
+<section class="view" id="budget">
+<h2>Monthly budget</h2><p class="sub">Track money coming in, purchases, bills and refunds. Choose a month to review its activity.</p>
+<div class="card tint-lav">
+<div class="fields">
+<div><label for="monthPick">Month</label><input type="month" id="monthPick"></div>
+<div><label for="incomeInput">Income for this month (₹)</label><input type="number" id="incomeInput" min="0" step=".01" placeholder="e.g. 5000"></div>
+</div>
+<div class="notice">Use positive amounts for money spent. Use a <b>negative amount for a refund, reversal or money returned</b>. SheSaves subtracts refunds from net spending automatically. A negative remaining balance is shown as overspending.</div>
+</div>
+<div class="grid three" style="margin-top:15px">
+<div class="card tint-mint"><span class="smalltxt">Income</span><b class="metric" id="bIncome">₹0</b></div>
+<div class="card tint-peach"><span class="smalltxt">Net spending</span><b class="metric" id="bSpent">₹0</b><span class="smalltxt" id="grossLine"></span></div>
+<div class="card tint-pink"><span class="smalltxt">Remaining</span><b class="metric" id="bRemain">₹0</b></div>
+</div>
+<div class="card" style="margin-top:15px">
+<h3 id="transactionFormTitle">Add a transaction</h3>
+<input type="hidden" id="editId">
+<div class="fields">
+<div><label for="txName">Description</label><input id="txName" maxlength="70" placeholder="Groceries, bus fare, refund…"></div>
+<div><label for="txAmount">Amount (₹)</label><input id="txAmount" type="number" step=".01" placeholder="e.g. 250 or -100"></div>
+<div><label for="txCategory">Category</label><select id="txCategory"><option>Food</option><option>Travel</option><option>Study</option><option>Health</option><option>Bills</option><option>Shopping</option><option>Entertainment</option><option>Income</option><option>Refund</option><option>Other</option></select></div>
+<div><label for="txDate">Date</label><input id="txDate" type="date"></div>
+</div>
+<div class="actions"><button class="btn" id="saveTx">Add transaction</button><button class="btn secondary hide" id="cancelEdit">Cancel edit</button></div>
+<p class="smalltxt">Positive = expense/outflow. Negative = refund or reversal/inflow. Income is recorded separately in the income field.</p>
+</div>
+<div class="card" style="margin-top:15px">
+<div class="row-between"><h3>Transactions</h3></div>
+<ul class="list" id="txList"><li class="empty">No transactions for this month yet.</li></ul>
+</div>
+<div class="card" style="margin-top:15px"><h3>Category breakdown</h3><div id="categoryBreakdown" class="empty">No spending recorded.</div></div>
+</section>
+
+<section class="view" id="goals">
+<h2>Savings goals</h2><p class="sub">Create more than one goal and keep track of each separately.</p>
+<div class="card tint-mint">
+<h3 id="goalFormTitle">Create a savings goal</h3><input type="hidden" id="goalEditId">
+<div class="fields"><div><label for="goalName">Goal name</label><input id="goalName" placeholder="Course fees, laptop, emergency fund…"></div><div><label for="goalTarget">Target amount (₹)</label><input id="goalTarget" type="number" min=".01" step=".01" placeholder="10000"></div><div><label for="goalSaved">Already saved (₹)</label><input id="goalSaved" type="number" min="0" step=".01" placeholder="1000"></div><div><label for="goalDate">Target date (optional)</label><input id="goalDate" type="date"></div></div>
+<div class="actions"><button class="btn" id="saveGoal">Save goal</button><button class="btn secondary hide" id="cancelGoal">Cancel</button></div>
+</div><div id="goalList" style="margin-top:15px"></div>
+</section>
+
+<section class="view" id="learn">
+<h2>Learn the money basics</h2><p class="sub">Short, practical lessons for India. This is education, not personal financial, tax or investment advice. Rules and rates change, so check the official links in the footer.</p>
+<div class="lesson">
+
+<details open><summary>Banking and accounts</summary>
+<p class="intro">A bank account is where your money is kept safe, and where UPI, cards and transfers connect to.</p>
+<h4>Good to know</h4>
+<ul>
+<li>A savings account lets you use your money any time and earns some interest. Compare charges, minimum-balance rules and interest before choosing.</li>
+<li>A basic savings (zero-balance) account needs no minimum balance. Banks offer it, so you don't need to pay to keep an account open.</li>
+<li>A fixed deposit (FD) locks a lump sum for a set time at a set rate. A recurring deposit (RD) takes a fixed amount every month. Closing early usually costs a penalty.</li>
+<li>Add a nominee, so your family can claim the money if something happens to you.</li>
+<li>Bank deposits are insured by DICGC up to ₹5 lakh per depositor, per bank. That covers all your accounts in the same bank together.</li>
+<li>Some minors aged 10 and above can now operate a savings account on their own, within the bank's own limits. Ask your bank.</li>
+</ul>
+<h4>Watch out</h4>
+<ul><li>Keep your KYC and mobile number updated. An account with no activity for a long time can turn dormant.</li></ul>
+<div class="actions try"><button class="btn secondary small" data-tab="goals">Set a savings goal</button></div>
+</details>
+
+<details><summary>UPI and digital safety</summary>
+<p class="intro">Most money scams work by rushing you into approving a payment. Slow down and check.</p>
+<h4>Rules that keep you safe</h4>
+<ul>
+<li>You enter your UPI PIN only to <b>pay</b>. Receiving money never needs a PIN. If a screen asks for it, money is about to leave.</li>
+<li>A "collect request" from a stranger is a request for you to send money. Decline it.</li>
+<li>Banks and officials never ask for your PIN, OTP, CVV or full card number. Hang up if someone does.</li>
+<li>Don't install a screen-sharing app or open a link or file because a caller told you to.</li>
+<li>Check the name and amount before you pay. Scan a QR code only to pay, never to receive.</li>
+<li>Get customer care numbers from your bank's app, website or card. Numbers from a search result can be fake.</li>
+</ul>
+<h4>If you think you've been cheated</h4>
+<ul>
+<li>Call your bank straight away and ask them to block and report it.</li>
+<li>Report it on the cyber crime helpline 1930 or at cybercrime.gov.in. Speed improves the chance of stopping the money.</li>
+<li>Save screenshots, transaction IDs and the caller's number. Tell a trusted adult too.</li>
+</ul>
+<div class="actions try"><button class="btn secondary small" id="toQuiz">Take the knowledge check</button></div>
+</details>
+
+<details><summary>Saving and emergency funds</summary>
+<p class="intro">Saving works best when it happens first, not with whatever is left over.</p>
+<ul>
+<li><b>Pay yourself first.</b> When money arrives, move your saving amount away, then spend the rest.</li>
+<li>Give each goal a name, a target and a date. A named goal is easier to stick to.</li>
+<li>Money you need within a year or two belongs somewhere safe and easy to reach, like a savings account, RD or FD.</li>
+<li>An emergency fund covers unexpected essentials like a phone repair or a medical bill. A common guide is 3 to 6 months of essential costs. If that feels huge, start with one month.</li>
+<li>Prices rise over time (inflation), so money sitting idle buys less each year. Compare the interest you earn with the rise in prices.</li>
+<li>Compound interest means you earn interest on your earlier interest. Starting early matters more than starting big.</li>
+</ul>
+<div class="actions try"><button class="btn secondary small" data-tab="goals">Savings goals</button><button class="btn secondary small" data-tab="tools">Compound interest calculator</button></div>
+</details>
+
+<details><summary>Loans and credit</summary>
+<p class="intro">Borrowing is not bad by itself. Borrowing without knowing the full cost is.</p>
+<ul>
+<li>A loan means paying back the amount borrowed plus interest and fees. An EMI is the monthly instalment.</li>
+<li>Compare the <b>total repayment</b>, not just the EMI. A longer tenure lowers the EMI but usually makes you pay more interest overall.</li>
+<li>A "flat" interest rate costs more than a reducing-balance rate with the same number. Ask which one applies.</li>
+<li>Lenders must give you a Key Fact Statement for retail loans. Read the interest rate, all charges, late fees and prepayment terms before you agree.</li>
+<li>On a credit card, pay the full bill by the due date. Paying only the minimum leaves the rest to build up interest, which is usually very high.</li>
+<li>A credit score (in India, commonly 300 to 900) reflects whether you repay on time and how much of your limit you use. You can get a free credit report from each credit bureau once a year.</li>
+</ul>
+<h4>Watch out</h4>
+<ul>
+<li>Borrow only from banks and lenders regulated by the RBI.</li>
+<li>Be careful with instant-loan apps that ask for your contacts or photos, or that threaten you. Never pay a fee up front to "release" a loan.</li>
+</ul>
+<div class="actions try"><button class="btn secondary small" data-tab="tools">EMI calculator</button></div>
+</details>
+
+<details><summary>Investing: risk and return</summary>
+<p class="intro">Investing can grow money over a long time, but returns are never guaranteed and you can lose money.</p>
+<ul>
+<li>Higher possible returns come with higher risk. Be wary of anyone who promises high returns with no risk.</li>
+<li>Before investing, build a small emergency fund and clear any high-interest debt. Invest only money you won't need soon.</li>
+<li>A mutual fund pools many people's money and invests it as described in its documents. Read the scheme details and the riskometer, and check the fees.</li>
+<li>A SIP is a way of investing a fixed amount at regular intervals, often into a mutual fund. You can start small. It does not guarantee profit or protect you from losses.</li>
+<li>Diversification means not putting all your money in one place.</li>
+<li>Use SEBI-registered intermediaries, and check registration on the SEBI website. Giving investment advice generally requires SEBI registration.</li>
+</ul>
+<h4>Red flags</h4>
+<ul><li>"Guaranteed returns", "double your money", pressure to decide today, or tips from WhatsApp or Telegram groups and social media accounts you can't verify.</li></ul>
+<div class="actions try"><button class="btn secondary small" data-tab="tools">SIP calculator</button></div>
+</details>
+
+<details><summary>Taxes and everyday documents</summary>
+<p class="intro">You don't need to be a tax expert, but you should know what your documents are for.</p>
+<ul>
+<li>PAN is your tax identity. It is needed for many financial transactions and for filing a tax return. Aadhaar and PAN serve different purposes, and you may need to link them.</li>
+<li>Income tax applies above a limit that can change with each Budget. Many students with little income owe no tax. A return can still be useful, for example to claim back tax already deducted or as proof of income.</li>
+<li>TDS is tax a bank or payer deducts before paying you, for example on interest above a limit. If your total income is below the taxable limit, you can ask the bank not to deduct it by giving Form 15G (for people under 60). If TDS was deducted anyway, you can claim it back by filing a return.</li>
+<li>Check your AIS and Form 26AS on the Income Tax portal to see the income and TDS reported against your PAN.</li>
+<li>DigiLocker stores official digital copies of documents like Aadhaar and mark sheets.</li>
+<li>Don't share PAN or Aadhaar copies with people you don't know.</li>
+</ul>
+<p class="smalltxt">Check current thresholds and forms at incometax.gov.in or with a qualified tax professional.</p>
+</details>
+
+<details><summary>Government-backed savings</summary>
+<p class="intro">These schemes are backed by the government. Rates are set by the government and reviewed regularly.</p>
+<ul>
+<li><b>Sukanya Samriddhi Account:</b> for a girl child, opened by a parent or guardian while she is under 10. It runs for 21 years from opening, with yearly deposit limits (currently ₹250 minimum and ₹1.5 lakh maximum). Partial withdrawal for education is allowed after she turns 18.</li>
+<li><b>PPF:</b> a 15-year account with a yearly deposit limit (currently ₹500 to ₹1.5 lakh) and rules for partial withdrawal.</li>
+<li><b>NSC:</b> a 5-year certificate from the post office.</li>
+</ul>
+<p class="smalltxt">Eligibility, limits, rates and tax treatment can change. Confirm them on India Post or your bank before opening an account.</p>
+<div class="actions try"><button class="btn secondary small" data-tab="tools">Compound interest calculator</button></div>
+</details>
+
+<details><summary>Your rights and how to complain</summary>
+<p class="intro">You are allowed to ask questions, get things in writing and complain.</p>
+<ul>
+<li>You can open an account and apply for credit in your own name. Lenders should not refuse you because of your gender.</li>
+<li>You have the right to know the fees, charges and interest in clear terms before you agree.</li>
+<li><b>Unauthorised transaction?</b> Report it to your bank at once, ideally within three working days. RBI rules limit your liability in many cases where the fault is not yours. Sharing your OTP or PIN yourself is treated differently.</li>
+<li><b>Money deducted but payment failed?</b> The bank must reverse it within RBI's time limits and may owe you compensation for delay. Ask your bank for the exact timeline.</li>
+<li>Recovery agents are not allowed to harass or threaten you.</li>
+</ul>
+<h4>Where to complain</h4>
+<ul>
+<li>Write to your bank first. Use the app, email or branch and keep the complaint reference number.</li>
+<li>If there is no reply in 30 days, or you are not satisfied, file a free complaint with the RBI Integrated Ombudsman at cms.rbi.org.in.</li>
+<li>Fraud: call 1930 or use cybercrime.gov.in. Investment complaints: SEBI SCORES. Insurance complaints: IRDAI Bima Bharosa.</li>
+</ul>
+<div class="actions try"><button class="btn secondary small" data-tab="budget">Record a refund in Budget</button></div>
+</details>
+
+</div>
+<div class="card tint-lav" id="quizCard" style="margin-top:18px"><h3>Knowledge check</h3><div id="quizArea"></div><div class="actions"><button class="btn" id="nextQuiz">Next question</button></div><div id="quizScore" class="smalltxt">Questions answered: 0</div></div>
+</section>
+
+
+<section class="view" id="tools">
+<h2>Money calculators</h2><p class="sub">Illustrative calculations. Actual products may have fees, taxes, changing rates or different terms.</p>
+<div class="grid">
+<div class="card tint-peach"><h3>Simple interest</h3><label for="siP">Principal (₹)</label><input id="siP" type="number" min="0" placeholder="10000"><label for="siR">Annual rate (%)</label><input id="siR" type="number" min="0" step=".01" placeholder="6"><label for="siT">Time (years)</label><input id="siT" type="number" min="0" step=".1" placeholder="2"><button class="btn" id="calcSI" style="margin-top:12px">Calculate</button><p id="siResult" class="notice">Enter values to calculate.</p></div>
+<div class="card tint-mint"><h3>Compound interest</h3><label for="ciP">Principal (₹)</label><input id="ciP" type="number" min="0" placeholder="10000"><label for="ciR">Annual rate (%)</label><input id="ciR" type="number" min="0" step=".01" placeholder="6"><label for="ciT">Time (years)</label><input id="ciT" type="number" min="0" step=".1" placeholder="2"><label for="ciN">Compounding per year</label><select id="ciN"><option value="1">Yearly</option><option value="2">Half-yearly</option><option value="4">Quarterly</option><option value="12">Monthly</option></select><button class="btn" id="calcCI" style="margin-top:12px">Calculate</button><p id="ciResult" class="notice">Enter values to calculate.</p></div>
+<div class="card tint-lav"><h3>Monthly savings target</h3><label for="goalCalcTarget">Target amount (₹)</label><input id="goalCalcTarget" type="number" min="0" placeholder="12000"><label for="goalCalcSaved">Already saved (₹)</label><input id="goalCalcSaved" type="number" min="0" placeholder="2000"><label for="goalCalcMonths">Months remaining</label><input id="goalCalcMonths" type="number" min=".1" step=".1" placeholder="10"><button class="btn" id="calcGoal" style="margin-top:12px">Calculate</button><p id="goalCalcResult" class="notice">Enter values to calculate.</p></div>
+<div class="card tint-pink"><h3>Budget split planner</h3><label for="splitIncome">Monthly income (₹)</label><input id="splitIncome" type="number" min="0" placeholder="15000"><p class="smalltxt">Illustrative 50/30/20 split: needs, wants and savings/debt goals. It is a starting point, not a rule.</p><button class="btn" id="calcSplit">Show split</button><div id="splitResult" class="notice">Enter income to see an example split.</div></div>
+<div class="card tint-peach"><h3>Loan EMI</h3><label for="emiP">Loan amount (₹)</label><input id="emiP" type="number" min="0" placeholder="50000"><label for="emiR">Annual interest rate (%)</label><input id="emiR" type="number" min="0" step=".01" placeholder="12"><label for="emiN">Tenure (months)</label><input id="emiN" type="number" min="1" step="1" placeholder="24"><button class="btn" id="calcEMI" style="margin-top:12px">Calculate</button><p id="emiResult" class="notice">Enter values to calculate. Assumes a reducing-balance rate.</p></div>
+<div class="card tint-mint"><h3>SIP growth</h3><label for="sipP">Monthly amount (₹)</label><input id="sipP" type="number" min="0" placeholder="500"><label for="sipR">Assumed annual return (%)</label><input id="sipR" type="number" min="0" step=".01" placeholder="10"><label for="sipT">Time (years)</label><input id="sipT" type="number" min="0" step=".1" placeholder="5"><button class="btn" id="calcSIP" style="margin-top:12px">Calculate</button><p id="sipResult" class="notice">Enter values to calculate. A SIP's real returns vary and can be negative.</p></div>
+</div>
+</section>
+
+<section class="view" id="checkin">
+<h2>Monthly money check-in</h2><p class="sub">A short review of your month: what came in, where it went, and what to do next. It uses what you recorded in Budget and Savings goals.</p>
+<div class="card"><div class="fields"><div><label for="checkMonth">Month</label><input type="month" id="checkMonth"></div></div><div class="actions"><button class="btn secondary small" id="dlCheckin">Download check-in</button></div></div>
+<div id="checkinContent"></div>
+</section>
+
+</main>
+<footer class="footer">
+<strong>SheSaves</strong><p>Financial education and personal tracking tools. Not financial, tax, legal or investment advice. Verify product terms and current rules with official sources.</p>
+<p><b>Privacy:</b> Your budget, transactions and goals are stored in this browser on this device. SheSaves does not send these entries to a server. Clearing browser storage may erase them. Download a backup regularly. Google Fonts may be requested from Google when online.</p>
+<p><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">RBI</a> · <a href="https://www.sebi.gov.in/" target="_blank" rel="noopener">SEBI</a> · <a href="https://www.dicgc.org.in/" target="_blank" rel="noopener">DICGC</a> · <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener">Income Tax Department</a> · <a href="https://cybercrime.gov.in/" target="_blank" rel="noopener">National Cyber Crime Reporting Portal</a> · <a href="https://www.indiapost.gov.in/" target="_blank" rel="noopener">India Post</a></p>
+</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(()=>{'use strict';
+const KEY='shesaves_v2';
+const $=id=>document.getElementById(id);
+const today=()=>new Date().toISOString().slice(0,10);
+const monthNow=()=>today().slice(0,7);
+const money=n=>'₹'+(Number(n)||0).toLocaleString('en-IN',{maximumFractionDigits:2});
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+let data={incomeByMonth:{},transactions:[],goals:[],quiz:{answered:0,correct:0}};
+try{const old=JSON.parse(localStorage.getItem(KEY));if(old&&typeof old==='object')data={...data,...old};}catch(e){}
+function persist(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch(e){toast('Could not save. Your browser storage may be full or disabled.');}}
+function toast(s){const t=$('toast');t.textContent=s;t.style.display='block';clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.style.display='none',2600);}
+function activeMonth(){return $('monthPick').value||monthNow();}
+function txFor(m){return data.transactions.filter(t=>t.date&&t.date.slice(0,7)===m);}
+function totals(m){const ts=txFor(m);const gross=ts.filter(t=>t.amount>0).reduce((a,t)=>a+t.amount,0);const refunds=ts.filter(t=>t.amount<0).reduce((a,t)=>a+Math.abs(t.amount),0);const net=gross-refunds;const income=Number(data.incomeByMonth[m]||0);return{gross,refunds,net,income,left:income-net,ts};}
+function fmtMonth(m){if(!m)return '';const [y,mo]=m.split('-').map(Number);return new Date(y,mo-1,1).toLocaleDateString('en-IN',{month:'long',year:'numeric'});}
+function showTab(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='checkin')renderCheckin();}
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+$('monthPick').value=monthNow();$('checkMonth').value=monthNow();$('txDate').value=today();
+$('monthPick').addEventListener('change',()=>{renderBudget();});
+$('incomeInput').addEventListener('input',()=>{const v=Math.max(0,Number($('incomeInput').value)||0);data.incomeByMonth[activeMonth()]=v;persist();renderBudget();});
+function renderBudget(){const m=activeMonth(),t=totals(m);$('incomeInput').value=data.incomeByMonth[m]??'';$('bIncome').textContent=money(t.income);$('bSpent').textContent=money(t.net);$('grossLine').textContent=`Gross outgoings ${money(t.gross)} · Refunds ${money(t.refunds)}`;$('bRemain').textContent=money(t.left);$('bRemain').className='metric '+(t.left<0?'negative':'positive');
+const list=$('txList');list.innerHTML='';const sorted=[...t.ts].sort((a,b)=>b.date.localeCompare(a.date));if(!sorted.length){list.innerHTML='<li class="empty">No transactions for this month yet.</li>';}sorted.forEach(x=>{const li=document.createElement('li');const left=document.createElement('div');left.innerHTML=`<b></b><div class="smalltxt"></div>`;left.querySelector('b').textContent=x.name;left.querySelector('div').textContent=`${x.date} · ${x.category}`;const right=document.createElement('div');right.style.textAlign='right';const amt=document.createElement('b');amt.textContent=(x.amount<0?'+ ':'− ')+money(Math.abs(x.amount));amt.className=x.amount<0?'positive':'negative';const controls=document.createElement('div');controls.className='goal-actions';const edit=document.createElement('button');edit.className='btn secondary small';edit.textContent='Edit';edit.onclick=()=>editTx(x.id);const del=document.createElement('button');del.className='btn danger small';del.textContent='Delete';del.onclick=()=>deleteTx(x.id);controls.append(edit,del);right.append(amt,controls);li.append(left,right);list.append(li);});
+const cats={};t.ts.forEach(x=>{if(x.amount>0)cats[x.category]=(cats[x.category]||0)+x.amount;else if(x.amount<0)cats[x.category]=(cats[x.category]||0)-Math.abs(x.amount);});const box=$('categoryBreakdown');box.innerHTML='';const entries=Object.entries(cats).filter(([,v])=>v!==0);if(!entries.length){box.textContent='No spending recorded.';box.className='empty';}else{box.className='';entries.sort((a,b)=>b[1]-a[1]).forEach(([k,v])=>{const row=document.createElement('div');row.className='barrow';const name=document.createElement('span');name.textContent=k;const track=document.createElement('div');track.className='bartrack';const fill=document.createElement('i');fill.style.width=Math.max(0,Math.min(100,Math.abs(v)/Math.max(1,t.gross)*100))+'%';track.append(fill);const val=document.createElement('b');val.textContent=(v<0?'+':'')+money(Math.abs(v));row.append(name,track,val);box.append(row);});}}
+function resetTxForm(){ $('editId').value='';$('txName').value='';$('txAmount').value='';$('txCategory').value='Food';$('txDate').value=today();$('transactionFormTitle').textContent='Add a transaction';$('saveTx').textContent='Add transaction';$('cancelEdit').classList.add('hide');}
+function editTx(id){const x=data.transactions.find(t=>t.id===id);if(!x)return;$('editId').value=id;$('txName').value=x.name;$('txAmount').value=x.amount;$('txCategory').value=x.category;$('txDate').value=x.date;$('transactionFormTitle').textContent='Edit transaction';$('saveTx').textContent='Update transaction';$('cancelEdit').classList.remove('hide');$('txName').focus();window.scrollTo({top:$('txName').getBoundingClientRect().top+window.scrollY-100,behavior:'smooth'});}
+function deleteTx(id){if(!confirm('Delete this transaction?'))return;data.transactions=data.transactions.filter(t=>t.id!==id);persist();renderBudget();toast('Transaction deleted.');}
+$('cancelEdit').onclick=resetTxForm;
+$('saveTx').onclick=()=>{const name=$('txName').value.trim(),amount=Number($('txAmount').value),date=$('txDate').value,id=$('editId').value;if(!name||!Number.isFinite(amount)||amount===0||!date){toast('Enter a description, a non-zero amount and a date.');return;}const tx={id:id||uid(),name,amount,category:$('txCategory').value,date};if(id){const i=data.transactions.findIndex(t=>t.id===id);if(i>=0)data.transactions[i]=tx;}else data.transactions.push(tx);persist();$('monthPick').value=date.slice(0,7);resetTxForm();renderBudget();toast(amount<0?'Refund/reversal recorded.':'Transaction saved.');};
+function renderGoals(){const box=$('goalList');box.innerHTML='';if(!data.goals.length){box.innerHTML='<div class="card empty">No goals yet. Create your first savings goal above.</div>';return;}data.goals.forEach(g=>{const pct=Math.min(100,Math.max(0,g.saved/g.target*100));const div=document.createElement('div');div.className='card goal';const top=document.createElement('div');top.className='row-between';const name=document.createElement('h3');name.textContent=g.name;const percent=document.createElement('b');percent.textContent=Math.round(pct)+'%';top.append(name,percent);const p=document.createElement('div');p.className='progress';const fill=document.createElement('span');fill.style.width=pct+'%';p.append(fill);const info=document.createElement('p');info.className='smalltxt';info.textContent=`${money(g.saved)} saved of ${money(g.target)} · ${money(Math.max(0,g.target-g.saved))} remaining${g.date?' · Target '+g.date:''}${g.saved>g.target?' · Target exceeded':''}`;const actions=document.createElement('div');actions.className='goal-actions';const add=document.createElement('button');add.className='btn soft small';add.textContent='Add savings';add.onclick=()=>{const v=prompt('How much did you add? (₹)');if(v===null)return;const n=Number(v);if(!Number.isFinite(n)||n<=0){toast('Enter a positive amount.');return;}g.saved+=n;persist();renderGoals();};const edit=document.createElement('button');edit.className='btn secondary small';edit.textContent='Edit';edit.onclick=()=>{ $('goalEditId').value=g.id;$('goalName').value=g.name;$('goalTarget').value=g.target;$('goalSaved').value=g.saved;$('goalDate').value=g.date||'';$('goalFormTitle').textContent='Edit savings goal';$('saveGoal').textContent='Update goal';$('cancelGoal').classList.remove('hide');};const del=document.createElement('button');del.className='btn danger small';del.textContent='Delete';del.onclick=()=>{if(confirm('Delete this savings goal?')){data.goals=data.goals.filter(x=>x.id!==g.id);persist();renderGoals();}};actions.append(add,edit,del);div.append(top,p,info,actions);box.append(div);});}
+function clearGoalForm(){$('goalEditId').value='';$('goalName').value='';$('goalTarget').value='';$('goalSaved').value='';$('goalDate').value='';$('goalFormTitle').textContent='Create a savings goal';$('saveGoal').textContent='Save goal';$('cancelGoal').classList.add('hide');}
+$('cancelGoal').onclick=clearGoalForm;
+$('saveGoal').onclick=()=>{const name=$('goalName').value.trim(),target=Number($('goalTarget').value),saved=Number($('goalSaved').value)||0,id=$('goalEditId').value,date=$('goalDate').value;if(!name||!Number.isFinite(target)||target<=0||saved<0){toast('Enter a name, a target above zero and saved amount of zero or more.');return;}const g={id:id||uid(),name,target,saved,date};if(id){const i=data.goals.findIndex(x=>x.id===id);if(i>=0)data.goals[i]=g;}else data.goals.push(g);persist();clearGoalForm();renderGoals();toast('Savings goal saved.');};
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function downloadBlob(blob,name){const a=document.createElement('a');const url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url);}
+const questions=[
+{q:'Should you share your UPI PIN to receive a refund?',a:['Yes, if the caller sounds official.','No. A UPI PIN authorises a payment.','Only with a bank employee.'],correct:1,why:'A UPI PIN is used to authorise a payment. Never share it with anyone.'},
+{q:'You get a UPI collect request from a stranger promising cashback. What do you do?',a:['Approve it and enter your PIN.','Decline it. Approving sends money out.','Approve it for a small amount first.'],correct:1,why:'A collect request asks you to pay. Receiving money never needs your PIN.'},
+{q:'What does a negative transaction amount mean in SheSaves?',a:['A refund or reversal that reduces net spending.','An extra expense.','A loan automatically taken out.'],correct:0,why:'Negative amounts are treated as refunds or reversals and reduce net spending.'},
+{q:'Money left your account but the payment failed. What is a good first step?',a:['Pay again straight away.','Save the transaction ID and contact your bank if it is not reversed in time.','Do nothing and hope.'],correct:1,why:'Failed payments are usually reversed. If not, the transaction ID helps your bank and the ombudsman trace it.'},
+{q:'Bank deposits in India are insured by DICGC up to how much per depositor, per bank?',a:['₹1 lakh','₹5 lakh','₹50 lakh'],correct:1,why:'DICGC insures deposits up to ₹5 lakh per depositor per bank, across your accounts in that bank.'},
+{q:'Where is an emergency fund best kept?',a:['In a risky investment for higher returns.','Somewhere safe and easy to reach.','Locked away for 15 years.'],correct:1,why:'Emergency money should be available quickly and should not be exposed to big losses.'},
+{q:'What should you compare before taking a loan?',a:['Only the monthly EMI.','The total repayment, interest and fees.','The colour of the bank app.'],correct:1,why:'The total cost includes principal, interest and fees, not just the EMI.'},
+{q:'What happens if you pay only the minimum due on a credit card?',a:['The balance is cleared.','The rest keeps building up interest.','Your credit score jumps.'],correct:1,why:'The unpaid balance is charged interest, usually at a high rate.'},
+{q:'What does a SIP describe?',a:['A guaranteed return.','A way of investing a fixed amount at regular intervals.','A type of bank account.'],correct:1,why:'A Systematic Investment Plan invests at regular intervals. Returns are not guaranteed.'},
+{q:'Someone on a messaging group promises guaranteed 2% returns every day. What is this?',a:['A safe investment.','A strong warning sign of a scam.','A government scheme.'],correct:1,why:'No legitimate investment can promise high guaranteed returns. Walk away and check SEBI registration.'},
+{q:'Your bank has not replied to your complaint after 30 days. What next?',a:['Give up.','File a free complaint with the RBI Integrated Ombudsman.','Post it on social media only.'],correct:1,why:'If the bank does not resolve it, the RBI Integrated Ombudsman is the next step.'},
+{q:'Which scheme is meant for a girl child?',a:['Sukanya Samriddhi Account','NSC','A credit card'],correct:0,why:'The Sukanya Samriddhi Account is opened for a girl child, by her parent or guardian, while she is under 10.'}
+];let qi=0,selected=-1;
+function renderQuiz(){const q=questions[qi],box=$('quizArea');box.innerHTML=`<b>${qi+1}. ${q.q}</b>`;q.a.forEach((a,i)=>{const b=document.createElement('button');b.className='quiz-option';b.textContent=a;b.onclick=()=>answerQuiz(i);box.append(b);});const f=document.createElement('div');f.id='quizFeedback';f.className='feedback';box.append(f);}
+function answerQuiz(i){if(selected!==-1)return;selected=i;const q=questions[qi];data.quiz.answered=(data.quiz.answered||0)+1;if(i===q.correct)data.quiz.correct=(data.quiz.correct||0)+1;persist();document.querySelectorAll('.quiz-option').forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.classList.add('selected');});$('quizFeedback').textContent=(i===q.correct?'Correct. ':'Not quite. ')+q.why;$('quizScore').textContent=`Questions answered: ${data.quiz.answered} · Correct: ${data.quiz.correct}`;}
+$('nextQuiz').onclick=()=>{qi=(qi+1)%questions.length;selected=-1;renderQuiz();};
+function num(id){return Number($(id).value);}
+$('calcSI').onclick=()=>{const p=num('siP'),r=num('siR'),t=num('siT');if(p<0||r<0||t<0||!$('siP').value||!$('siR').value||!$('siT').value){$('siResult').textContent='Enter valid non-negative values.';return;}const i=p*r*t/100;$('siResult').textContent=`Interest: ${money(i)} · Total: ${money(p+i)}`;};
+$('calcCI').onclick=()=>{const p=num('ciP'),r=num('ciR'),t=num('ciT'),n=num('ciN');if(p<0||r<0||t<0||!$('ciP').value||!$('ciR').value||!$('ciT').value){$('ciResult').textContent='Enter valid non-negative values.';return;}const total=p*Math.pow(1+r/100/n,n*t);$('ciResult').textContent=`Estimated total: ${money(total)} · Growth: ${money(total-p)}. Assumes a constant rate and regular compounding.`;};
+$('calcGoal').onclick=()=>{const target=num('goalCalcTarget'),saved=num('goalCalcSaved'),months=num('goalCalcMonths');if(target<0||saved<0||months<=0||!$('goalCalcTarget').value||!$('goalCalcMonths').value){$('goalCalcResult').textContent='Enter a target, saved amount and positive number of months.';return;} $('goalCalcResult').textContent=`You need approximately ${money(Math.max(0,target-saved)/months)} per month.`;};
+$('calcSplit').onclick=()=>{const v=num('splitIncome');if(v<0||!$('splitIncome').value){$('splitResult').textContent='Enter a valid income amount.';return;}$('splitResult').textContent=`Needs (50%): ${money(v*.5)} · Wants (30%): ${money(v*.3)} · Savings/debt goals (20%): ${money(v*.2)}. Adjust these proportions to your actual essentials and circumstances.`;};
+$('calcEMI').onclick=()=>{const p=num('emiP'),r=num('emiR'),n=num('emiN');if(!$('emiP').value||!$('emiR').value||!$('emiN').value||p<=0||r<0||n<1){$('emiResult').textContent='Enter a loan amount, a rate of 0 or more and at least 1 month.';return;}const i=r/12/100;const emi=i===0?p/n:p*i*Math.pow(1+i,n)/(Math.pow(1+i,n)-1);const total=emi*n;$('emiResult').textContent=`EMI: ${money(emi)} a month · Total repayment: ${money(total)} · Interest paid: ${money(total-p)}. Fees and charges are not included.`;};
+$('calcSIP').onclick=()=>{const p=num('sipP'),r=num('sipR'),t=num('sipT');if(!$('sipP').value||!$('sipR').value||!$('sipT').value||p<=0||r<0||t<=0){$('sipResult').textContent='Enter a monthly amount above zero, a rate of 0 or more and a time above zero.';return;}const n=Math.round(t*12),i=r/12/100;const fv=i===0?p*n:p*((Math.pow(1+i,n)-1)/i)*(1+i);const inv=p*n;$('sipResult').textContent=`You would invest ${money(inv)}. At the assumed return it could grow to about ${money(fv)} (gain ${money(fv-inv)}). This is an illustration, not a promise.`;};
+const WANTS=['Shopping','Entertainment'],ESSENTIAL=['Bills','Health'];
+function daysIn(m){const [y,mo]=m.split('-').map(Number);return new Date(y,mo,0).getDate();}
+function goalNeed(g){const rem=Math.max(0,g.target-g.saved);if(rem===0)return{rem,done:true};if(!g.date)return{rem};const now=new Date(),end=new Date(g.date+'T00:00:00');if(end<new Date(now.getFullYear(),now.getMonth(),now.getDate()))return{rem,overdue:true};const mu=(end.getFullYear()-now.getFullYear())*12+(end.getMonth()-now.getMonth());const months=Math.max(1,mu);return{rem,months,perMonth:rem/months};}
+function buildCheckin(m){
+const t=totals(m),net=t.net,income=t.income,left=t.left;
+const by={};t.ts.forEach(x=>{by[x.category]=(by[x.category]||0)+x.amount;});
+const cats=Object.entries(by).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]);
+const catTotal=cats.reduce((a,[,v])=>a+v,0);
+const wantsNet=WANTS.reduce((a,k)=>a+Math.max(0,by[k]||0),0);
+const refunds=t.ts.filter(x=>x.amount<0).sort((a,b)=>a.date.localeCompare(b.date));
+const refundFlags=refunds.filter(r=>!data.transactions.some(x=>x.amount>0&&x.category===r.category&&x.amount>=Math.abs(r.amount)&&x.date<=r.date));
+const seen={};t.ts.filter(x=>x.amount>0).forEach(x=>{const k=x.name.trim().toLowerCase()+'|'+x.amount+'|'+x.date;(seen[k]=seen[k]||[]).push(x);});
+const dupes=Object.values(seen).filter(a=>a.length>1).map(a=>({name:a[0].name,amount:a[0].amount,date:a[0].date,count:a.length}));
+const alerts=[];
+if(income>0&&net>income)alerts.push(`You spent ${money(net-income)} more than the income you recorded.`);
+if(income>0&&wantsNet/income>0.3)alerts.push(`Shopping and entertainment came to ${Math.round(wantsNet/income*100)}% of your income. A common guide is about 30% for wants.`);
+if(income>0&&cats.length&&cats[0][1]/income>0.4)alerts.push(`${cats[0][0]} took ${Math.round(cats[0][1]/income*100)}% of your income. Check that this was planned.`);
+if(net>0&&(by.Other||0)/net>0.25)alerts.push(`${Math.round(by.Other/net*100)}% of your spending is filed under Other. Giving transactions a clear category shows where your money really goes.`);
+if(m===monthNow()&&income>0&&net<=income){const day=new Date().getDate();if(day>=5){const proj=net/day*daysIn(m);if(proj>income)alerts.push(`At your current pace you will spend about ${money(proj)} by the end of the month, which is ${money(proj-income)} over your income.`);}}
+const goals=data.goals.map(g=>({g,pct:Math.min(100,Math.max(0,g.saved/g.target*100)),need:goalNeed(g)}));
+const monthlyNeeds=goals.reduce((a,x)=>a+(x.need.perMonth||0),0);
+let saveTarget=0;if(income>0){saveTarget=Math.min(income,Math.ceil(monthlyNeeds>0?monthlyNeeds:income*0.2));}
+const spendLimit=income>0?Math.max(0,Math.floor(income-saveTarget)):0;
+const sugg=[];
+if(income>0)sugg.push(goals.length?`Pay yourself first: when your money arrives, move ${money(saveTarget)} towards your goals, then plan to spend no more than ${money(spendLimit)}.`:`Pay yourself first: when your money arrives, set aside about ${money(saveTarget)}, then plan to spend no more than ${money(spendLimit)}.`);
+const flex=cats.find(([k])=>!ESSENTIAL.includes(k));
+if(flex&&net>0)sugg.push(`Try trimming ${flex[0]} by about 10%, which is ${money(flex[1]*0.1)}. It is your biggest flexible category.`);
+if(refundFlags.length||dupes.length)sugg.push('Follow up on the flagged refunds or possible double charges above, so you get back any money owed.');
+if(!goals.length)sugg.push('Create a savings goal with a target and a date. A named goal is easier to keep up.');
+else if(!goals.some(x=>/emergency/i.test(x.g.name)))sugg.push('Consider adding a small emergency fund goal, even one month of essential costs.');
+if(net>0&&(by.Other||0)/net>0.25)sugg.push('Record each expense the same day and pick a proper category instead of Other.');
+return{t,net,income,left,by,cats,catTotal,refunds,refundFlags,dupes,alerts,goals,monthlyNeeds,saveTarget,spendLimit,sugg:sugg.slice(0,5)};}
+let lastCheckin=null;
+function renderCheckin(){
+const m=$('checkMonth').value||monthNow(),c=buildCheckin(m);lastCheckin={m,c};const box=$('checkinContent');
+if(!c.t.ts.length&&!c.income){box.innerHTML=`<div class="card chk"><p>Nothing is recorded for ${fmtMonth(m)} yet. Add your income and a few transactions in Budget, then come back for your check-in.</p><div class="actions"><button class="btn small" data-go="budget">Go to Budget</button></div></div>`;return;}
+let h='';
+let inc;
+if(!c.income)inc=`<div class="notice warn">No income is recorded for this month, so spending cannot be compared yet.</div><button class="btn secondary small" data-go="budget">Add income in Budget</button>`;
+else if(c.left<0)inc=`<div class="progress"><span style="width:100%;background:var(--red)"></span></div><div class="notice warn">You spent ${money(-c.left)} more than the income you recorded. If you received money you haven't entered, such as a gift or pocket money, add it in Budget.</div>`;
+else{const pct=Math.round(c.net/c.income*100);inc=`<div class="progress"><span style="width:${Math.min(100,pct)}%"></span></div><div class="notice ${pct>=90?'warn':'good'}">You spent ${pct}% of your income and ${money(c.left)} is left.</div>`;}
+h+=`<div class="card chk"><h3>Income and spending</h3><div class="grid three"><div class="card tint-mint"><span class="smalltxt">Income</span><b class="metric">${money(c.income)}</b></div><div class="card tint-peach"><span class="smalltxt">Net spending</span><b class="metric">${money(c.net)}</b></div><div class="card tint-pink"><span class="smalltxt">${c.left<0?'Overspent by':'Left'}</span><b class="metric ${c.left<0?'negative':'positive'}">${money(Math.abs(c.left))}</b></div></div>${inc}</div>`;
+let cat='';
+if(!c.cats.length)cat='<p class="empty">No spending recorded.</p>';
+else c.cats.slice(0,3).forEach(([k,v])=>{cat+=`<div class="barrow"><span>${escapeHtml(k)}</span><div class="bartrack"><i style="width:${Math.round(v/c.catTotal*100)}%"></i></div><b>${money(v)}</b></div>`;});
+h+=`<div class="card chk"><h3>Biggest spending categories</h3>${cat}${c.cats.length>3?'<p class="smalltxt">Showing your top 3 of '+c.cats.length+' categories.</p>':''}</div>`;
+let rf='';
+if(!c.refunds.length)rf+='<p>No refunds or reversals recorded this month.</p><div class="notice">If a payment failed or you returned something and the money has not come back, keep the transaction ID and give your bank a few working days. Then contact the bank. If it is still unresolved, you can complain to the RBI Integrated Ombudsman. Record the money in Budget as a negative amount when it arrives.</div>';
+else{rf+=`<p>${c.refunds.length} refund${c.refunds.length>1?'s':''} or reversal${c.refunds.length>1?'s':''} totalling <b class="positive">${money(c.t.refunds)}</b>.</p><ul class="list">${c.refunds.map(x=>`<li><span>${escapeHtml(x.name)}<br><small class="muted">${x.date} · ${escapeHtml(x.category)}</small></span><b class="positive">+ ${money(Math.abs(x.amount))}</b></li>`).join('')}</ul>`;
+c.refundFlags.forEach(x=>{rf+=`<div class="notice warn">"${escapeHtml(x.name)}" (${money(Math.abs(x.amount))}) has no earlier ${escapeHtml(x.category)} expense of at least that amount on record. Check the amount and category, or add the original purchase.</div>`;});
+if(!c.refundFlags.length&&!c.dupes.length)rf+='<div class="notice good">Every refund matches an expense on record.</div>';}
+c.dupes.forEach(d=>{rf+=`<div class="notice warn">Possible double charge: "${escapeHtml(d.name)}" ${money(d.amount)} on ${d.date} appears ${d.count} times. If you were charged twice, ask the merchant or your bank for a reversal.</div>`;});
+h+=`<div class="card chk"><h3>Refund and reversal check</h3>${rf}</div>`;
+let al;
+if(!c.income)al='<div class="notice warn">Add your income in Budget to get overspending alerts.</div>';
+else if(!c.alerts.length)al='<div class="notice good">No overspending alerts this month.</div>';
+else al=c.alerts.map(a=>`<div class="notice warn">${escapeHtml(a)}</div>`).join('');
+h+=`<div class="card chk"><h3>Overspending alerts</h3>${al}</div>`;
+let gl;
+if(!c.goals.length)gl='<p>You have no savings goals yet.</p><button class="btn secondary small" data-go="goals">Create a goal</button>';
+else{gl=c.goals.map(x=>{let note;if(x.need.done)note='Target reached';else if(x.need.overdue)note='Target date has passed';else if(x.need.perMonth)note=`Needs about ${money(x.need.perMonth)} a month to finish by ${x.g.date}`;else note=`${money(x.need.rem)} to go. Add a target date to see a monthly amount.`;return `<div class="goal"><div class="row-between"><b>${escapeHtml(x.g.name)}</b><b>${Math.round(x.pct)}%</b></div><div class="progress"><span style="width:${x.pct}%"></span></div><p class="smalltxt" style="margin:0">${money(x.g.saved)} of ${money(x.g.target)} · ${note}</p></div>`;}).join('');
+if(c.monthlyNeeds>0){gl+=c.left>=c.monthlyNeeds?`<div class="notice good">You had ${money(c.left)} left this month. Your goals need about ${money(c.monthlyNeeds)} a month, so you can cover them.</div>`:`<div class="notice warn">Your goals need about ${money(c.monthlyNeeds)} a month and you had ${money(Math.max(0,c.left))} left. Trim spending or move a target date.</div>`;}}
+h+=`<div class="card chk"><h3>Savings goal progress</h3>${gl}</div>`;
+let nx='';
+if(c.income>0)nx+=`<div class="planbox"><div><span class="smalltxt">Income to plan with</span><b class="metric">${money(c.income)}</b></div><div><span class="smalltxt">Save first</span><b class="metric">${money(c.saveTarget)}</b></div><div><span class="smalltxt">Aim to spend under</span><b class="metric">${money(c.spendLimit)}</b></div></div>`;
+nx+=c.sugg.length?`<ul style="padding-left:20px;margin:8px 0">${c.sugg.map(s=>`<li style="padding:4px 0">${escapeHtml(s)}</li>`).join('')}</ul>`:'<p>Keep recording your spending and run this check-in again next month.</p>';
+if(c.income>0)nx+='<p class="smalltxt">Based on this month\'s income. Change the numbers if your income changes.</p>';
+h+=`<div class="card chk tint-lav"><h3>Practical steps for next month</h3>${nx}</div>`;
+box.innerHTML=h;}
+function checkinText(m,c){const L=['SHESAVES MONTHLY CHECK-IN',fmtMonth(m),'','INCOME AND SPENDING',`Income: ${money(c.income)}`,`Gross spending: ${money(c.t.gross)}`,`Refunds and reversals: ${money(c.t.refunds)}`,`Net spending: ${money(c.net)}`,`${c.left<0?'Overspent by':'Left'}: ${money(Math.abs(c.left))}`,'','BIGGEST CATEGORIES'];
+if(c.cats.length)c.cats.slice(0,3).forEach(([k,v])=>L.push(`${k}: ${money(v)}`));else L.push('No spending recorded');
+L.push('','REFUND AND REVERSAL CHECK');if(c.refunds.length){c.refunds.forEach(x=>L.push(`${x.date} | ${x.name} | ${x.category} | +${money(Math.abs(x.amount))}`));}else L.push('No refunds or reversals recorded');
+c.refundFlags.forEach(x=>L.push(`Check: "${x.name}" has no earlier matching expense on record`));c.dupes.forEach(d=>L.push(`Check: possible double charge "${d.name}" ${money(d.amount)} on ${d.date} (${d.count} times)`));
+L.push('','OVERSPENDING ALERTS');if(c.alerts.length)c.alerts.forEach(a=>L.push('- '+a));else L.push('None');
+L.push('','SAVINGS GOALS');if(c.goals.length)c.goals.forEach(x=>L.push(`${x.g.name}: ${money(x.g.saved)} of ${money(x.g.target)} (${Math.round(x.pct)}%)${x.need.perMonth?' | needs about '+money(x.need.perMonth)+' a month':''}`));else L.push('No goals set');
+L.push('','NEXT MONTH');if(c.income>0)L.push(`Save first: ${money(c.saveTarget)} | Aim to spend under: ${money(c.spendLimit)}`);c.sugg.forEach(s=>L.push('- '+s));
+L.push('','TRANSACTIONS');if(c.t.ts.length)[...c.t.ts].sort((a,b)=>a.date.localeCompare(b.date)).forEach(x=>L.push(`${x.date} | ${x.name} | ${x.category} | ${x.amount<0?'Refund +':'Spent '}${money(Math.abs(x.amount))}`));else L.push('None');
+L.push('','This check-in uses only what you recorded in SheSaves on this device. It is educational and is not financial advice.');return L.join('\n');}
+$('checkMonth').addEventListener('change',renderCheckin);
+$('dlCheckin').onclick=()=>{renderCheckin();if(!lastCheckin)return;downloadBlob(new Blob([checkinText(lastCheckin.m,lastCheckin.c)],{type:'text/plain;charset=utf-8'}),`shesaves-checkin-${lastCheckin.m}.txt`);};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)showTab(b.dataset.go);});
+
+renderBudget();renderGoals();renderQuiz();$('quizScore').textContent=`Questions answered: ${data.quiz.answered||0} · Correct: ${data.quiz.correct||0}`;
+const tips=['Your UPI PIN is only for paying. If a screen asks for it while you are "receiving" money, stop.','Pay yourself first: move your savings away as soon as money arrives, then spend the rest.','Compare the total repayment on a loan, not just the monthly EMI.','Paying only the minimum on a credit card lets the rest build up expensive interest.','Promised "guaranteed" high returns are a classic scam sign.','An emergency fund is money for surprises. Start with one month of essentials.','Banks never ask for your OTP, PIN or CVV. Hang up if someone does.','Keep transaction IDs. They make refunds and complaints much faster.','Starting small and early beats starting big and late.','Check that an investment adviser is SEBI-registered before you act on their tips.'];
+let ti=Math.floor(Date.now()/864e5)%tips.length;function showTip(){$('tipText').textContent=tips[ti];}
+$('tipNext').onclick=()=>{ti=(ti+1)%tips.length;showTip();};showTip();
+const tr=$('tickerTrack');tr.insertAdjacentHTML('beforeend',tr.innerHTML.replace(/<span>/g,'<span aria-hidden="true">'));
+$('toQuiz').onclick=()=>$('quizCard').scrollIntoView({behavior:'smooth',block:'center'});
+document.querySelectorAll('[data-topic]').forEach(b=>b.addEventListener('click',()=>{const n=Number(b.dataset.topic);showTab('learn');const ds=document.querySelectorAll('#learn .lesson details');ds.forEach((d,i)=>{d.open=i===n;});if(ds[n])setTimeout(()=>ds[n].scrollIntoView({behavior:'smooth',block:'start'}),80);}));
+let deferredPrompt=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;$('installBtn').hidden=false;});$('installBtn').onclick=async()=>{if(!deferredPrompt)return;deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$('installBtn').hidden=true;};
+if('serviceWorker'in navigator&&location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+})();
+</script>
+</body></html>
